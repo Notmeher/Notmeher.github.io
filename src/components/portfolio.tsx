@@ -943,7 +943,7 @@ export function Portfolio() {
               <p className={styles.sectionIndex}>06 / FEATURED PUBLICATIONS</p>
               <h2>Selected research.</h2>
               <p className={styles.sectionSummary}>
-                Published highlights from the complete research archive.
+                Latest highlights from the complete research archive.
               </p>
             </Reveal>
 

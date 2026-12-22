@@ -512,6 +512,60 @@ export const researchInterests = [
 
 export const publications: Publication[] = [
   {
+    category: "Conference",
+    year: "2026",
+    title: "NEXUS: Structured Runtime Safety for Tool-Using LLM Agent",
+    featured: true,
+    venue:
+      "Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026, pp. 2203–2232",
+    status: "Published",
+    publishedDate: "Nov 2026",
+    coreRank: "ICORE/CORE Rank: B",
+    authors: [
+      "Elias Hossain",
+      "Md Mehedi Hasan Nipu",
+      "Tasfia Nuzhat Ornee",
+      "Rajib Rana",
+      "Niloofar Yousefi",
+    ],
+    href: "https://aclanthology.org/2026.findings-aacl.112/",
+  },
+  {
+    category: "Conference",
+    year: "2027",
+    title:
+      "ProvenanceGuard: Learned Detection of Cache-Timing Side Channels via Agent-Graph Provenance in Multi-Agent LLM Serving",
+    venue:
+      "19th International Conference on Agents and Artificial Intelligence (ICAART 2027)",
+    status: "Accepted",
+    coreRank: "ICORE/CORE Rank: B",
+    href: "https://icaart.scitevents.org/",
+    featured: true,
+  },
+  {
+    category: "Journal",
+    year: "2026",
+    title:
+      "MedBayes-Lite: A Clinical Uncertainty Governance Layer for Risk-Aware Medical Decision Support",
+    venue: "Frontiers in Digital Health, Vol. 8, 1950239",
+    status: "Published",
+    publishedDate: "11 Dec 2026",
+    impactFactor: "Q1, IF: 5.2",
+    featured: true,
+    authors: [
+      "Elias Hossain",
+      "Md Mehedi Hasan Nipu",
+      "Maleeha Sheikh",
+      "Tasfia Nuzhat",
+      "Rajib Rana",
+      "Subash Neupane",
+      "Björn W. Schuller",
+      "Niall Higgins",
+      "Niloofar Yousefi",
+    ],
+    href: "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1950239/full",
+  },
+  {
     category: "Preprint",
     year: "2026",
     title:
@@ -566,36 +620,6 @@ export const publications: Publication[] = [
     href: "https://arxiv.org/abs/2607.19430",
   },
   {
-    category: "Conference",
-    year: "2027",
-    title:
-      "ProvenanceGuard: Learned Detection of Cache-Timing Side Channels via Agent-Graph Provenance in Multi-Agent LLM Serving",
-    venue:
-      "19th International Conference on Agents and Artificial Intelligence (ICAART 2027)",
-    status: "Accepted",
-    coreRank: "ICORE/CORE Rank: B",
-    href: "https://icaart.scitevents.org/",
-  },
-  {
-    category: "Conference",
-    year: "2026",
-    title: "NEXUS: Structured Runtime Safety for Tool-Using LLM Agent",
-    featured: true,
-    venue:
-      "Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026, pp. 2203–2232",
-    status: "Published",
-    publishedDate: "Nov 2026",
-    coreRank: "ICORE/CORE Rank: B",
-    authors: [
-      "Elias Hossain",
-      "Md Mehedi Hasan Nipu",
-      "Tasfia Nuzhat Ornee",
-      "Rajib Rana",
-      "Niloofar Yousefi",
-    ],
-    href: "https://aclanthology.org/2026.findings-aacl.112/",
-  },
-  {
     category: "Journal",
     year: "2026",
     title:
@@ -604,7 +628,6 @@ export const publications: Publication[] = [
     status: "Published",
     href: "https://ieeexplore.ieee.org/abstract/document/11598769",
     impactFactor: "Q1, IF: 8.7",
-    featured: true,
     authors: [
       "Elias Hossain",
       "Md. Mehedi Hasan Bhuiyan Nipu",
@@ -621,29 +644,6 @@ export const publications: Publication[] = [
     venue: "EAI Endorsed Transactions on Pervasive Health and Technology",
     status: "Published",
     href: "https://publications.eai.eu/index.php/phat/article/view/5543",
-  },
-  {
-    category: "Journal",
-    year: "2026",
-    title:
-      "MedBayes-Lite: A Clinical Uncertainty Governance Layer for Risk-Aware Medical Decision Support",
-    venue: "Frontiers in Digital Health, Vol. 8, 1950239",
-    status: "Published",
-    publishedDate: "11 Dec 2026",
-    impactFactor: "Q1, IF: 5.2",
-    featured: true,
-    authors: [
-      "Elias Hossain",
-      "Md Mehedi Hasan Nipu",
-      "Maleeha Sheikh",
-      "Tasfia Nuzhat",
-      "Rajib Rana",
-      "Subash Neupane",
-      "Björn W. Schuller",
-      "Niall Higgins",
-      "Niloofar Yousefi",
-    ],
-    href: "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1950239/full",
   },
   {
     category: "Conference",

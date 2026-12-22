@@ -40,7 +40,7 @@ export default function ResearchPage() {
         <section className={styles.hero}>
           <div className={styles.heroMeta}>
             <span>ARCHIVE / {String(publications.length).padStart(2, "0")}</span>
-            <span>2024 - 2026</span>
+            <span>2024 - 2027</span>
           </div>
           <div className={styles.heroGrid}>
             <h1>Research &amp; Publications.</h1>
@@ -50,7 +50,7 @@ export default function ResearchPage() {
                 models, clinical AI, computer vision, federated learning, and
                 responsible datasets.
               </p>
-              <p className={styles.updated}>LAST UPDATED / AUG 2026</p>
+              <p className={styles.updated}>LAST UPDATED / DEC 2026</p>
             </div>
           </div>
         </section>

@@ -63,6 +63,55 @@ export const experience: Experience[] = [
     projects: [
       {
         number: "01",
+        title:
+          "SDLC Security Agent: Query-Engine SAST Platform with AI Triage and Pull-Request Security Bot",
+        achievements: [
+          {
+            lead: "Built a static-analysis engine",
+            detail:
+              "that turns Python, JavaScript and TypeScript code into a SQLite fact database, then runs about 590 security checks across 209 CWEs. The checks are written in a custom Datalog-style rule language (PSL) that compiles to SQL.",
+          },
+          {
+            lead: "Covered the OWASP Top 10 vulnerability classes",
+            detail:
+              "plus Angular, Vue, Dockerfile, GitHub Actions, MCP tool-poisoning and prompt-injection risks, using cross-function taint tracking and parallel workers.",
+          },
+          {
+            lead: "Added an optional Claude agent layer",
+            detail:
+              "where Sonnet triages alerts and Opus re-checks unsure cases. A dismissal needs both models to agree, and agents run under a cost budget with read-only tools.",
+          },
+          {
+            lead: "Built a pull-request security bot",
+            detail:
+              "that takes GitHub and GitLab webhooks, scans only the changed files, and posts a PR comment, a commit status and SARIF reports. It uses a retry-safe job queue and HMAC-verified webhooks.",
+          },
+          {
+            lead: "Benchmarked on four public suites",
+            detail:
+              "with recall of 86.3% (OWASP BenchmarkPython), 90.8% (PySASTBench), 68.6% (Nimbus) and 70% (OWASP Juice Shop).",
+          },
+        ],
+        technologies: [
+          "Python 3.12",
+          "FastAPI",
+          "SQLite",
+          "SQLAlchemy",
+          "PostgreSQL",
+          "tree-sitter",
+          "Claude Agent SDK",
+          "Anthropic Claude Opus/Sonnet",
+          "SARIF",
+          "GitHub and GitLab webhooks",
+          "Azure Blob Storage",
+          "Docker",
+          "JavaScript/TypeScript",
+          "Angular",
+          "Vue",
+        ],
+      },
+      {
+        number: "02",
         title: "AuditPilot: Multi-Agent AI Platform for Regulatory Compliance Auditing",
         achievements: [
           {
@@ -103,7 +152,7 @@ export const experience: Experience[] = [
         ],
       },
       {
-        number: "02",
+        number: "03",
         title:
           "RFPGen: AI-Powered Government RFP Aggregation & Proposal Generation Platform",
         achievements: [
@@ -146,7 +195,7 @@ export const experience: Experience[] = [
         ],
       },
       {
-        number: "03",
+        number: "04",
         title: "BM Product Accelerator: AI-Powered Full-Stack Application Generator",
         achievements: [
           {
@@ -200,7 +249,7 @@ export const experience: Experience[] = [
       "Shipped Salesforce automation, document-intelligence workflows, computer-vision fraud detection, and geospatial compliance products.",
     projects: [
       {
-        number: "04",
+        number: "05",
         title: "SFAGent: AI-Powered Salesforce Agentic Compliance System",
         achievements: [
           {
@@ -245,7 +294,7 @@ export const experience: Experience[] = [
         ],
       },
       {
-        number: "05",
+        number: "06",
         title: "AI-Powered Automated Check Fraud Detection",
         achievements: [
           {
@@ -288,7 +337,7 @@ export const experience: Experience[] = [
         ],
       },
       {
-        number: "06",
+        number: "07",
         title: "GeoViz: Modern Flight-Based Compliance System",
         achievements: [
           {
@@ -344,7 +393,7 @@ export const experience: Experience[] = [
       "Developed RAG agents, competitive-intelligence workflows, and document-processing applications while evaluating retrieval quality.",
     projects: [
       {
-        number: "07",
+        number: "08",
         title: "GenBot: Advanced RAG-Based Web Chatbot with CrewAI",
         achievements: [
           {
@@ -384,7 +433,7 @@ export const experience: Experience[] = [
         ],
       },
       {
-        number: "08",
+        number: "09",
         title: "Company Competitor Service Analysis and SWOT AI Agent",
         achievements: [
           {
@@ -420,7 +469,7 @@ export const experience: Experience[] = [
         ],
       },
       {
-        number: "09",
+        number: "10",
         title: "LLM Powered Legal Contract Generator",
         achievements: [
           {
@@ -521,12 +570,23 @@ export const publications: Publication[] = [
   },
   {
     category: "Conference",
-    year: "2026",
-    title: "NEXUS: Structured Runtime Safety for Tool-Using LLM Agents",
+    year: "2027",
+    title:
+      "ProvenanceGuard: Learned Detection of Cache-Timing Side Channels via Agent-Graph Provenance in Multi-Agent LLM Serving",
     venue:
-      "The 5th Asia-Pacific Chapter of the Association for Computational Linguistics & the 15th International Joint Conference on Natural Language Processing (AACL-IJCNLP 2026)",
+      "19th International Conference on Agents and Artificial Intelligence (ICAART 2027)",
     status: "Accepted",
-    publishedDate: "25 May 2026",
+    coreRank: "ICORE/CORE Rank: B",
+    href: "https://icaart.scitevents.org/",
+  },
+  {
+    category: "Conference",
+    year: "2026",
+    title: "NEXUS: Structured Runtime Safety for Tool-Using LLM Agent",
+    venue:
+      "Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026, pp. 2203–2232",
+    status: "Published",
+    publishedDate: "Nov 2026",
     coreRank: "ICORE/CORE Rank: B",
     authors: [
       "Elias Hossain",
@@ -535,7 +595,7 @@ export const publications: Publication[] = [
       "Rajib Rana",
       "Niloofar Yousefi",
     ],
-    href: "https://arxiv.org/abs/2607.19356v1",
+    href: "https://aclanthology.org/2026.findings-aacl.112/",
   },
   {
     category: "Journal",
@@ -557,13 +617,26 @@ export const publications: Publication[] = [
     href: "https://publications.eai.eu/index.php/phat/article/view/5543",
   },
   {
-    category: "Preprint",
-    year: "2025",
+    category: "Journal",
+    year: "2026",
     title:
-      "MedBayes-Lite: Bayesian Uncertainty Quantification for Safe Clinical Decision Support",
-    venue: "arXiv preprint 2511.16625",
-    status: "Under review",
-    href: "https://arxiv.org/abs/2511.16625",
+      "MedBayes-Lite: A Clinical Uncertainty Governance Layer for Risk-Aware Medical Decision Support",
+    venue: "Frontiers in Digital Health, Vol. 8, 1950239",
+    status: "Published",
+    publishedDate: "11 Dec 2026",
+    impactFactor: "Q1, IF: 5.2",
+    authors: [
+      "Elias Hossain",
+      "Md Mehedi Hasan Nipu",
+      "Maleeha Sheikh",
+      "Tasfia Nuzhat",
+      "Rajib Rana",
+      "Subash Neupane",
+      "Björn W. Schuller",
+      "Niall Higgins",
+      "Niloofar Yousefi",
+    ],
+    href: "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1950239/full",
   },
   {
     category: "Conference",

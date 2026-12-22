@@ -539,6 +539,12 @@ export const publications: Publication[] = [
       "19th International Conference on Agents and Artificial Intelligence (ICAART 2027)",
     status: "Accepted",
     coreRank: "ICORE/CORE Rank: B",
+    authors: [
+      "Md. Mehedi Hasan Nipu",
+      "Mohammad Sakib Mahmood",
+      "Jubayer Al Mahmud",
+      "M. F. Mridha",
+    ],
     href: "https://icaart.scitevents.org/",
     featured: true,
   },

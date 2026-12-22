@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Production AI systems, multi-agent workflows, and applied machine learning research.",
     type: "website",
-    images: [new URL("images/avatar.png", metadataBase).toString()],
+    images: [new URL("images/og.jpg", metadataBase).toString()],
   },
 };
 

@@ -10,6 +10,13 @@ export const metadata: Metadata = {
   title: "CV | Mehedi Hasan Nipu",
   description:
     "Curriculum vitae of Mehedi Hasan Nipu, AI engineer and researcher.",
+  openGraph: {
+    title: "CV | Mehedi Hasan Nipu",
+    description:
+      "Curriculum vitae of Mehedi Hasan Nipu, AI engineer and researcher.",
+    type: "website",
+    images: [withBasePath("/images/og.jpg")],
+  },
 };
 
 export default function CvPage() {

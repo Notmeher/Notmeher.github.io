@@ -4,6 +4,7 @@ import { useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { ArrowUpRight } from "lucide-react";
 import {
+  isOwnName,
   publications,
   researchInterests,
   type PublicationFilter,
@@ -100,7 +101,7 @@ export function ResearchArchive() {
                   <p className={styles.authors}>
                     {publication.authors.map((author, authorIndex) => (
                       <span key={author}>
-                        {author === "Md Mehedi Hasan Nipu" ? (
+                        {isOwnName(author) ? (
                           <strong>{author}</strong>
                         ) : (
                           author

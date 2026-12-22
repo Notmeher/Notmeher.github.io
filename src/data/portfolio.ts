@@ -47,7 +47,11 @@ export type Publication = {
   href?: string;
   impactFactor?: string;
   coreRank?: string;
+  featured?: boolean;
 };
+
+export const isOwnName = (author: string) =>
+  /Mehedi Hasan (Bhuiyan )?Nipu/.test(author);
 
 export const experience: Experience[] = [
   {
@@ -286,12 +290,6 @@ export const experience: Experience[] = [
           "Whisper",
           "FastAPI",
         ],
-        links: [
-          {
-            label: "Salesforce AI Agent",
-            href: "https://salesforcebotbm.azurewebsites.net/",
-          },
-        ],
       },
       {
         number: "06",
@@ -329,10 +327,6 @@ export const experience: Experience[] = [
           {
             label: "Interactive Demo",
             href: "https://bytemethodai.navattic.com/4n1302c9?g=cmev4cpgq000004ld64as0s91&s=0",
-          },
-          {
-            label: "Live Application",
-            href: "https://bmsg.azurewebsites.net/",
           },
         ],
       },
@@ -555,7 +549,8 @@ export const publications: Publication[] = [
   {
     category: "Preprint",
     year: "2026",
-    title: "ChannelGuard: Safe Models Do Not Compose into Safe Multi-Agent Systems",
+    title:
+      "ChannelGuard: From Borrowed Safety to Application-Controlled Defenses in Multi-Agent LLMs",
     venue: "arXiv:2607.19430",
     status: "Preprint",
     publishedDate: "20 Jul 2026",
@@ -563,8 +558,10 @@ export const publications: Publication[] = [
       "Elias Hossain",
       "Md Mehedi Hasan Nipu",
       "Fatema Tuj Johora Faria",
-      "Tasfia Nuzhat Ornee",
+      "Shubhashis Roy Dipta",
       "Maleeha Sheikh",
+      "Tasfia Nuzhat Ornee",
+      "Niloofar Yousefi",
     ],
     href: "https://arxiv.org/abs/2607.19430",
   },
@@ -583,6 +580,7 @@ export const publications: Publication[] = [
     category: "Conference",
     year: "2026",
     title: "NEXUS: Structured Runtime Safety for Tool-Using LLM Agent",
+    featured: true,
     venue:
       "Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026, pp. 2203–2232",
     status: "Published",
@@ -606,6 +604,14 @@ export const publications: Publication[] = [
     status: "Published",
     href: "https://ieeexplore.ieee.org/abstract/document/11598769",
     impactFactor: "Q1, IF: 8.7",
+    featured: true,
+    authors: [
+      "Elias Hossain",
+      "Md. Mehedi Hasan Bhuiyan Nipu",
+      "Mohammad Sakib Mahmood",
+      "Md. Jakir Hossen",
+      "M. F. Mridha",
+    ],
   },
   {
     category: "Journal",
@@ -625,6 +631,7 @@ export const publications: Publication[] = [
     status: "Published",
     publishedDate: "11 Dec 2026",
     impactFactor: "Q1, IF: 5.2",
+    featured: true,
     authors: [
       "Elias Hossain",
       "Md Mehedi Hasan Nipu",

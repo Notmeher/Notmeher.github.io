@@ -9,6 +9,13 @@ export const metadata: Metadata = {
   title: "Research & Publications | Mehedi Hasan Nipu",
   description:
     "Research publications, preprints, conference papers, journals, and open datasets by Mehedi Hasan Nipu.",
+  openGraph: {
+    title: "Research & Publications | Mehedi Hasan Nipu",
+    description:
+      "Research publications, preprints, conference papers, journals, and open datasets by Mehedi Hasan Nipu.",
+    type: "website",
+    images: [withBasePath("/images/og.jpg")],
+  },
 };
 
 export default function ResearchPage() {

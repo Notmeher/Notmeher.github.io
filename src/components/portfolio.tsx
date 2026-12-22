@@ -24,6 +24,7 @@ import {
   activities,
   capabilities,
   experience,
+  isOwnName,
   publications,
   technicalSkills,
 } from "@/data/portfolio";
@@ -95,7 +96,10 @@ const loaderGlyphFragments = [
   { value: "XYZ", code: "12", left: "86%", top: "45%", x: 132, y: -8, z: 230, rx: -30, ry: -70, rz: -18 },
 ] as const;
 
-const featuredPublications = publications.slice(0, 3);
+const featuredPublications = publications.filter(
+  (publication) => publication.featured,
+);
+const projectCount = experience.flatMap((item) => item.projects).length;
 
 const heroContentVariants = {
   hidden: {},
@@ -501,7 +505,7 @@ export function Portfolio() {
                 className={styles.heroEyebrow}
                 variants={heroItemVariants}
               >
-                <span>APPLICATION DEVELOPER(AI/ML)</span>
+                <span>APPLICATION DEVELOPER (AI/ML)</span>
                 <span>DHAKA, BANGLADESH</span>
               </motion.div>
 
@@ -567,7 +571,7 @@ export function Portfolio() {
             >
               <div className={styles.heroPortraitImage}>
                 <Image
-                  src={withBasePath("/images/avatar.png")}
+                  src={withBasePath("/images/avatar.webp")}
                   alt="Portrait of Mehedi Hasan Nipu"
                   fill
                   sizes="(max-width: 820px) 72vw, 400px"
@@ -624,7 +628,7 @@ export function Portfolio() {
 
               <Reveal className={styles.profileFacts} delay={0.08}>
                 <div>
-                  <strong>06</strong>
+                  <strong>{String(projectCount).padStart(2, "0")}</strong>
                   <span>Production systems selected below</span>
                 </div>
                 <div>
@@ -939,7 +943,7 @@ export function Portfolio() {
               <p className={styles.sectionIndex}>06 / FEATURED PUBLICATIONS</p>
               <h2>Selected research.</h2>
               <p className={styles.sectionSummary}>
-                Three recent outputs from the complete research archive.
+                Published highlights from the complete research archive.
               </p>
             </Reveal>
 
@@ -971,7 +975,7 @@ export function Portfolio() {
                     <p className={styles.featuredAuthors}>
                       {publication.authors.map((author, authorIndex) => (
                         <span key={author}>
-                          {author === "Md Mehedi Hasan Nipu" ? (
+                          {isOwnName(author) ? (
                             <strong>{author}</strong>
                           ) : (
                             author

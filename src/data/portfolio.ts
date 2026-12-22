@@ -663,6 +663,7 @@ export const publications: Publication[] = [
     venue:
       "35th International Conference on Computer Theory and Applications",
     status: "Published",
+    coreRank: "ICORE/CORE Rank: C",
     href: "https://ieeexplore.ieee.org/abstract/document/11519951",
   },
   {

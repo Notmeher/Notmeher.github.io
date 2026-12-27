@@ -572,6 +572,40 @@ export const publications: Publication[] = [
     href: "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1950239/full",
   },
   {
+    category: "Conference",
+    year: "2026",
+    title:
+      "SpinoFuseNet: A Parameter-Efficient Feature-Fusion Ensemble with Dual Attention Gating for Lumbar Spine Degenerative Severity Classification",
+    venue:
+      "2026 IEEE 3rd International Conference on Computing, Applications and Systems (COMPAS)",
+    status: "Published",
+    publishedDate: "Oct 2026",
+    authors: [
+      "Md Mehedi Hasan Nipu",
+      "Chinmoy Mitra",
+      "Tarannum Ahmed Nowshin",
+      "Israt Moyeen Noumi",
+    ],
+    href: "https://ieeexplore.ieee.org/abstract/document/11834018",
+  },
+  {
+    category: "Conference",
+    year: "2026",
+    title:
+      "Ben-Misandry: A Bengali Dataset and Late-Fusion Transformer Framework for Detecting Anti-Male Gender Hate",
+    venue:
+      "2026 IEEE 3rd International Conference on Computing, Applications and Systems (COMPAS)",
+    status: "Published",
+    publishedDate: "Oct 2026",
+    authors: [
+      "Md Mehedi Hasan Nipu",
+      "Chinmoy Mitra",
+      "Tarannum Ahmed Nowshin",
+      "Israt Moyeen Noumi",
+    ],
+    href: "https://ieeexplore.ieee.org/abstract/document/11834027",
+  },
+  {
     category: "Preprint",
     year: "2026",
     title:
@@ -659,6 +693,14 @@ export const publications: Publication[] = [
     venue:
       "5th International Conference on Electrical, Computer & Telecommunication Engineering",
     status: "Published",
+    authors: [
+      "Abdullah Rakib Akand",
+      "Md. Mehedi Hasan Bhuiyan Nipu",
+      "Isha Das",
+      "Golam Ali",
+      "Atahar Hossain",
+      "Fahad Siddique Faisal",
+    ],
     href: "https://ieeexplore.ieee.org/document/11429379",
   },
   {
@@ -670,6 +712,12 @@ export const publications: Publication[] = [
       "35th International Conference on Computer Theory and Applications",
     status: "Published",
     coreRank: "ICORE/CORE Rank: C",
+    authors: [
+      "Md Abu Yusuf",
+      "Madhusodan Chakraborty",
+      "Md Mehedi Hasan Bhuiyan Nipu",
+      "Md Niamul Ahsan",
+    ],
     href: "https://ieeexplore.ieee.org/abstract/document/11519951",
   },
   {
@@ -679,6 +727,14 @@ export const publications: Publication[] = [
       "Deep Learning-Based Classification of Rice Varieties for Agricultural Applications",
     venue: "IEEE ARIIA 2024",
     status: "Published",
+    authors: [
+      "Irfan Sadiq Rahat",
+      "Hritwik Ghosh",
+      "Md Al Adnan",
+      "Md Mehedi Hasan Nipu",
+      "Mohammed Altaf Ahmed",
+      "Q S Tameem Naz",
+    ],
     href: "https://ieeexplore.ieee.org/document/11051570",
   },
   {

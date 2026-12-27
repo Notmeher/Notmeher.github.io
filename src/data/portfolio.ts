@@ -683,6 +683,14 @@ export const publications: Publication[] = [
       "From Pixels to Pathology: The Power of CNNs in Detecting Tuberculosis",
     venue: "EAI Endorsed Transactions on Pervasive Health and Technology",
     status: "Published",
+    authors: [
+      "Hritwik Ghosh",
+      "Pavan Kumar P",
+      "Irfan Sadiq Rahat",
+      "Md Mehedi Hasan Nipu",
+      "Garigipati Rama Krishna",
+      "J V R Ravindra",
+    ],
     href: "https://publications.eai.eu/index.php/phat/article/view/5543",
   },
   {
